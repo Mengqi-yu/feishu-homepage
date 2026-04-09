@@ -30,7 +30,10 @@ git remote add origin https://github.com/Mengqi-yu/feishu-homepage.git
 git push -u origin main
 ```
 
-如果提示你登录 GitHub：按提示在浏览器里登录授权即可。
+如果推送时提示 `Authentication failed`：
+
+- 推荐用 GitHub Desktop：登录后把本地仓库发布（Publish）到同名仓库即可
+- 或使用 GitHub CLI：安装 `gh` 后执行 `gh auth login`（浏览器登录授权），再重新 `git push`
 
 ## 3. 打开 Pages（只做一次）
 
