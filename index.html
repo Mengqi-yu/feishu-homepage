@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1220" />
+    <title>我的个人主页</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <section class="view is-active" data-view="home">
+        <main class="shell">
+          <section class="hero">
+            <div class="hero-top">
+              <h1 class="title">你好，我是于梦琪</h1>
+              <p class="signature"></p>
+            </div>
+
+            <div class="photo-wrap" role="img" aria-label="照片位置">
+              <div class="photo-frame">
+                <img
+                  class="photo"
+                  id="profilePhoto"
+                  src="./cover.jpg"
+                  data-fallback="./profile.jpg"
+                  alt="我的封面照片"
+                />
+              </div>
+            </div>
+          </section>
+
+          <footer class="foot">
+            <span class="foot-left">© <span class="year"></span> 于梦琪</span>
+            <span class="foot-right">适配飞书内置浏览器</span>
+          </footer>
+        </main>
+      </section>
+
+      <section class="view" data-view="hub">
+        <main class="shell">
+          <header class="topbar">
+            <a class="icon-btn" href="#home" aria-label="返回首页" data-route="home" data-press>←</a>
+            <div class="topbar-title">
+              <div class="topbar-kicker">子页面</div>
+              <div class="topbar-main">我的模块</div>
+            </div>
+            <a class="icon-btn" href="#contact" aria-label="联系" data-scroll="contact" data-press>✉︎</a>
+          </header>
+
+          <section class="mini-profile">
+            <img
+              class="mini-profile-photo"
+              id="hubPhoto"
+              src="./avatar.jpg"
+              data-fallback="./profile.jpg"
+              alt="我的子页照片"
+            />
+            <div class="mini-profile-body">
+              <div class="mini-profile-name">于梦琪</div>
+              <div class="mini-profile-meta">
+                <span>年龄：31岁</span>
+              </div>
+              <div class="mini-profile-edu">教育经历：2013.08-2017.06 哈尔滨师范大学 本科</div>
+            </div>
+          </section>
+
+          <section class="panel" id="contact">
+            <div class="panel-title">联系我</div>
+            <div class="panel-body">
+              <div class="kv">
+                <div class="kv-k">邮箱</div>
+                <div class="kv-v">
+                  <a class="link" href="mailto:841614567@qq.com">841614567@qq.com</a>
+                </div>
+              </div>
+              <div class="kv">
+                <div class="kv-k">飞书</div>
+                <div class="kv-v">
+                  <a
+                    class="link"
+                    href="https://www.feishu.cn/invitation/page/add_contact/?token=bb8g961a-8319-471f-bf3e-52e36935e637&amp;unique_id=WbL3g3ikcDAvEgPLfPNiOg=="
+                    >点我添加飞书联系人</a>
+                </div>
+              </div>
+              <div class="kv">
+                <div class="kv-k">一句话</div>
+                <div class="kv-v">长期主义，持续交付。</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="grid">
+            <a class="card" href="#experience" data-route="experience" data-press>
+              <div class="card-icon" aria-hidden="true">💼</div>
+              <div class="card-body">
+                <div class="card-title">个人工作经历</div>
+                <div class="card-desc">公司 / 职位 / 成果与项目</div>
+              </div>
+              <div class="card-chevron" aria-hidden="true">→</div>
+            </a>
+
+            <a class="card" href="#hobbies" data-route="hobbies" data-press>
+              <div class="card-icon" aria-hidden="true">🎯</div>
+              <div class="card-body">
+                <div class="card-title">爱好</div>
+                <div class="card-desc">我热爱的事情与自我成长</div>
+              </div>
+              <div class="card-chevron" aria-hidden="true">→</div>
+            </a>
+
+            <a class="card" href="#milestones" data-route="milestones" data-press>
+              <div class="card-icon" aria-hidden="true">⏳</div>
+              <div class="card-body">
+                <div class="card-title">里程碑</div>
+                <div class="card-desc">关键节点 / 重要成绩 / 代表事件</div>
+              </div>
+              <div class="card-chevron" aria-hidden="true">→</div>
+            </a>
+          </section>
+
+          <footer class="foot">
+            <span class="foot-left">© <span class="year"></span> 于梦琪</span>
+            <span class="foot-right">适配飞书内置浏览器</span>
+          </footer>
+        </main>
+      </section>
+
+      <section class="view" data-view="experience">
+        <main class="shell">
+          <header class="topbar">
+            <a class="icon-btn" href="#hub" aria-label="返回模块" data-route="hub" data-press>←</a>
+            <div class="topbar-title">
+              <div class="topbar-kicker">详情</div>
+              <div class="topbar-main">个人工作经历</div>
+            </div>
+            <a class="icon-btn" href="#home" aria-label="回到首页" data-route="home" data-press>⌂</a>
+          </header>
+
+          <section class="panel">
+            <div class="panel-title">概要</div>
+            <div class="panel-body">
+              <div class="chips">
+                <span class="chip">教学研发</span>
+                <span class="chip">教研体系搭建</span>
+                <span class="chip">分层教学设计</span>
+                <span class="chip">学情分析</span>
+              </div>
+              <p class="paragraph">
+                资深数学教师与教研主导者，拥有多年一线教学与班级管理经验。擅长知识体系标准化梳理、学情数据洞察与分层教学落地，曾主导建立年级数学资源库与试卷命题规范流程，具备出色的教研规划与团队协作能力。
+              </p>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-title">关键数据</div>
+            <div class="panel-body">
+              <div class="metrics">
+                <div class="metric">
+                  <div class="metric-k">辐射学生</div>
+                  <div class="metric-v">500+</div>
+                  <div class="metric-d">复习资料覆盖量</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-k">错题洞察</div>
+                  <div class="metric-v">600+</div>
+                  <div class="metric-d">典型案例积累</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-k">命题输出</div>
+                  <div class="metric-v">300+</div>
+                  <div class="metric-d">各类试卷与训练</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-k">一线经验</div>
+                  <div class="metric-v">8年</div>
+                  <div class="metric-d">教学教研积淀</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="timeline">
+            <article class="tl-item">
+              <div class="tl-dot" aria-hidden="true"></div>
+              <div class="tl-card">
+                <div class="tl-head">
+                  <div class="tl-title">初高中数学辅导教师（个人/机构）</div>
+                  <div class="tl-meta">2023.10 - 2025.10</div>
+                </div>
+                <ul class="tl-list">
+                  <li>主导高中数学辅导讲义的产出，供 3 位教师使用</li>
+                  <li>进行初高中数学辅导，积累初高中典型错题案例，持续优化教学讲义与测试题</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <div class="tl-dot" aria-hidden="true"></div>
+              <div class="tl-card">
+                <div class="tl-head">
+                  <div class="tl-title">数学教师、班主任 · 浙江省金华市浦江县第二中学</div>
+                  <div class="tl-meta">2017.08 - 2023.07</div>
+                </div>
+                <ul class="tl-list">
+                  <li><strong>知识体系梳理</strong>：系统梳理高中数学所有核心知识点思维导图，形成标准化复习框架，作为年级统一复习资料，覆盖全年级 500+ 学生</li>
+                  <li><strong>学生学情洞察</strong>：积累 600+ 学生典型错题案例，总结学生常见误区，为精准教学提供依据</li>
+                  <li><strong>分层教学实践</strong>：根据教学经验设计并落地分层教学方案</li>
+                  <li><strong>教研协作</strong>：主导年级数学教研活动，牵头命制晚测卷、周测卷、月考卷、专题训练 300+，建立年级资源库；制定试卷命题规范流程（含难度控制、知识点分布标准），被教研组沿用至下一学年</li>
+                </ul>
+              </div>
+            </article>
+          </section>
+
+          <section class="panel">
+            <div class="panel-title">能力矩阵</div>
+            <div class="panel-body">
+              <div class="skills">
+                <div class="skill">
+                  <div class="skill-top">
+                    <span class="skill-name">教研规划与命题</span><span class="skill-val">强</span>
+                  </div>
+                  <div class="bar"><div class="bar-in" style="width: 90%"></div></div>
+                </div>
+                <div class="skill">
+                  <div class="skill-top">
+                    <span class="skill-name">知识体系构建</span><span class="skill-val">强</span>
+                  </div>
+                  <div class="bar"><div class="bar-in" style="width: 85%"></div></div>
+                </div>
+                <div class="skill">
+                  <div class="skill-top">
+                    <span class="skill-name">学情洞察分析</span><span class="skill-val">中-强</span>
+                  </div>
+                  <div class="bar"><div class="bar-in" style="width: 80%"></div></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <footer class="foot">
+            <span class="foot-left">© <span class="year"></span> 于梦琪</span>
+            <span class="foot-right">可继续补充：作品集/证书/开源</span>
+          </footer>
+        </main>
+      </section>
+
+      <section class="view" data-view="hobbies">
+        <main class="shell">
+          <header class="topbar">
+            <a class="icon-btn" href="#hub" aria-label="返回模块" data-route="hub" data-press>←</a>
+            <div class="topbar-title">
+              <div class="topbar-kicker">详情</div>
+              <div class="topbar-main">爱好</div>
+            </div>
+            <a class="icon-btn" href="#home" aria-label="回到首页" data-route="home" data-press>⌂</a>
+          </header>
+
+          <section class="panel">
+            <div class="panel-title">我热爱的事情</div>
+            <div class="panel-body">
+              <div class="list-cards">
+                <article class="mini-card">
+                  <div class="mini-top">
+                    <div class="mini-icon" aria-hidden="true">📚</div>
+                    <div class="mini-title">阅读</div>
+                  </div>
+                  <div class="mini-desc">偏好商业、心理、历史类书籍，卡片式记录与知识输出。</div>
+                </article>
+
+                <article class="mini-card">
+                  <div class="mini-top">
+                    <div class="mini-icon" aria-hidden="true">🎹</div>
+                    <div class="mini-title">音乐</div>
+                  </div>
+                  <div class="mini-desc">用音乐让大脑休息，提升审美与专注力。</div>
+                </article>
+
+                <article class="mini-card">
+                  <div class="mini-top">
+                    <div class="mini-icon" aria-hidden="true">✈️</div>
+                    <div class="mini-title">旅行旅行</div>
+                  </div>
+                  <div class="mini-desc">去不同的城市与风景里充电，记录见闻与灵感。</div>
+                </article>
+
+                <article class="mini-card">
+                  <div class="mini-top">
+                    <div class="mini-icon" aria-hidden="true">🧠</div>
+                    <div class="mini-title">AI 探索</div>
+                  </div>
+                  <div class="mini-desc">持续尝试新模型与工具，用最短路径把 AI 用进工作流。</div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-title">我的原则</div>
+            <div class="panel-body">
+              <div class="quote">
+                <div class="quote-mark" aria-hidden="true">“</div>
+                <div class="quote-text">做难而正确的事；用作品说话；让自己保持可被协作。</div>
+              </div>
+            </div>
+          </section>
+
+          <footer class="foot">
+            <span class="foot-left">© <span class="year"></span> 于梦琪</span>
+            <span class="foot-right">可继续补充：旅行/摄影/志愿</span>
+          </footer>
+        </main>
+      </section>
+
+      <section class="view" data-view="milestones">
+        <main class="shell">
+          <header class="topbar">
+            <a class="icon-btn" href="#hub" aria-label="返回模块" data-route="hub" data-press>←</a>
+            <div class="topbar-title">
+              <div class="topbar-kicker">详情</div>
+              <div class="topbar-main">里程碑</div>
+            </div>
+            <a class="icon-btn" href="#home" aria-label="回到首页" data-route="home" data-press>⌂</a>
+          </header>
+
+          <section class="panel">
+            <div class="panel-title">我的关键节点</div>
+            <div class="panel-body">
+              <p class="paragraph">从一线教学到教育产品研发的持续进化，用数据与教研沉淀推动教学质量提升。</p>
+            </div>
+          </section>
+
+          <section class="timeline">
+            <article class="tl-item">
+              <div class="tl-dot" aria-hidden="true"></div>
+              <div class="tl-card">
+                <div class="tl-head">
+                  <div class="tl-title">2023 · 教研产出与辅导转化</div>
+                  <div class="tl-meta">个人/机构阶段</div>
+                </div>
+                <ul class="tl-list">
+                  <li>完成初高中数学辅导讲义的体系化建设，并投入实际教学</li>
+                  <li>沉淀并持续迭代初高中典型错题库，形成数据驱动的教学反馈闭环</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <div class="tl-dot" aria-hidden="true"></div>
+              <div class="tl-card">
+                <div class="tl-head">
+                  <div class="tl-title">2020 · 年级数学资源库建立</div>
+                  <div class="tl-meta">浦江二中阶段</div>
+                </div>
+                <ul class="tl-list">
+                  <li>主导建立年级统一数学资源库，产出 300+ 份测评卷与专题训练</li>
+                  <li>确立试卷命题规范与难度控制标准，成为教研组长效传承资产</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <div class="tl-dot" aria-hidden="true"></div>
+              <div class="tl-card">
+                <div class="tl-head">
+                  <div class="tl-title">2017 · 开启一线教学生涯</div>
+                  <div class="tl-meta">浦江二中阶段</div>
+                </div>
+                <ul class="tl-list">
+                  <li>担任数学教师与班主任，开始长达 6 年的一线教学实践</li>
+                  <li>逐步探索分层教学方案并系统梳理高中数学核心知识体系</li>
+                </ul>
+              </div>
+            </article>
+          </section>
+
+          <footer class="foot">
+            <span class="foot-left">© <span class="year"></span> 于梦琪</span>
+            <span class="foot-right">可扩展：奖项/媒体报道/演讲</span>
+          </footer>
+        </main>
+      </section>
+    </div>
+
+    <div class="modal" id="photoModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-sheet" role="dialog" aria-label="查看照片">
+        <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+        <img class="modal-img" id="modalImg" alt="我的照片（大图）" />
+      </div>
+    </div>
+
+    <audio
+      id="bgm"
+      src="./bgm.mp3"
+      data-src="https://c6.y.qq.com/base/fcgi-bin/u?__=QD2mvtzg0rZe"
+      preload="auto"
+      autoplay
+      loop
+    ></audio>
+    <button class="music-toggle" type="button" data-music-toggle aria-label="音乐开关">🔊</button>
+    <script src="./main.js" defer></script>
+  </body>
+</html>
